@@ -1,0 +1,27 @@
+# 运行时产物
+config.json
+config.bak.json
+logs/
+__pycache__/
+*.pyc
+
+# 打包中间产物
+build/
+dist/
+*.log
+
+# 本地便携版（不入库，release 单独发）
+便携版/
+Maya批量渲染-便携版.zip
+
+# 本机专属快捷方式（写死了本机 pythonw 路径）
+Maya批量渲染.lnk
+
+# 图标中间稿
+icon_src.png
+icon_16.png
+icon_24.png
+icon_32.png
+icon_48.png
+icon_16_preview.png
+icon_small_preview.png
