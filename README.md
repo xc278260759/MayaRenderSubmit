@@ -28,6 +28,8 @@
 
 或者 `python main.py`。目录里的 `Maya批量渲染.lnk` 是挂了 `icon.ico` 的快捷方式。
 
+**不想装 Python 就用便携版**：[Releases](https://github.com/xc278260759/MayaRenderSubmit/releases) 里下 `MayaRenderSubmit-portable-*.zip`，解压后双击 `Maya批量渲染.exe`，整个文件夹一起拷即可。
+
 ## 打包成免 Python 的便携版
 
 ```
